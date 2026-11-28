@@ -12,6 +12,7 @@
 :root{--ink:#2C2440;--muted:#6E6A75;--purple:#56457F;--deep:#2E2939;--orange:#F27A37;--orange-text:#C0531F;--teal:#0F7C9C;--tint:#EFEDF5;--border:#E3DFEA;--lav:#B3A6D6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section,header.hero{scroll-margin-top:64px}
 body{margin:0;font-family:Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:17px}
 h1,h2,h3,.m{font-family:Montserrat,Arial,sans-serif}
 a{color:var(--purple)}a:hover{color:var(--deep)}
@@ -29,6 +30,7 @@ header.hero{background:var(--deep);color:#fff;padding:56px 0 64px}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
 .hero .eyebrow{font-family:Montserrat,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lav);margin:0 0 18px}
 .hero h1{font-size:56px;line-height:1.02;margin:0 0 20px;font-weight:800}
+.poster{width:100%;height:720px;object-fit:cover;object-position:top center}
 .hero .bar{width:56px;height:4px;background:var(--orange);margin:0 0 20px}
 .hero .pitch{font-family:Montserrat,Arial,sans-serif;font-size:22px;line-height:1.35;font-weight:600;margin:0 0 22px}
 .hero .role{color:#E3DFEA;font-size:15px;margin:0 0 18px}
@@ -39,7 +41,7 @@ header.hero{background:var(--deep);color:#fff;padding:56px 0 64px}
 .btn.ghost{border:1.5px solid #E3DFEA;color:#fff}
 .btn.ghost:hover{background:#fff;color:var(--deep)}
 .hero figure{margin:0}
-.hero figure img{border-radius:14px}
+.hero figure img{border-radius:14px;width:100%;height:440px;object-fit:cover;object-position:top left;border:1px solid rgba(227,223,234,.25)}
 .hero figcaption{font-size:13px;color:#E3DFEA;margin-top:10px}
 section{padding:64px 0;border-bottom:1px solid var(--border)}
 section.tint{background:var(--tint)}
@@ -98,6 +100,7 @@ footer{background:var(--deep);color:#E3DFEA;padding:40px 0;font-size:15px}
 footer a{color:#fff}
 @media (max-width:860px){
 .hero-grid,.proj,.two,.diagram{grid-template-columns:minmax(0,1fr)}
+.hero figure img{height:300px}.poster{height:520px}
 .strands,.cards,.tiles{grid-template-columns:minmax(0,1fr)}
 .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hero h1{font-size:44px}h2{font-size:28px}.question{font-size:22px}
@@ -169,7 +172,7 @@ footer a{color:#fff}
 <div class="status"><p class="label">Status and results</p><p>About 10 families used the deployed app; their feedback changed the product. Today every hint a child sees is written and reviewed by educators. The AI guide is specified and in development, not yet tested. No efficacy results yet.</p></div>
 </div>
 <div class="media">
-<img src="assets/home.jpg" alt="IgniteThinking home screen suggesting the warm-up puzzle The Dance Loop" width="1600" height="1006" loading="lazy">
+<img src="assets/home.jpg" alt="IgniteThinking home screen suggesting the warm-up puzzle The Dance Loop" width="1600" height="719" loading="lazy">
 <p class="cap">Home: the first-visit warm-up, The Dance Loop (find what repeats in a robot’s dance).</p>
 </div>
 </div>
@@ -227,8 +230,8 @@ footer a{color:#fff}
 </ul></div>
 </div>
 <div class="media">
-<a href="assets/kls-full.jpg"><img src="assets/kls.jpg" alt="Poster: Assisted scores flatter, measuring what a child can do unaided" width="933" height="1400" loading="lazy"></a>
-<p class="cap">Poster presented at the Khan Lab School AI in Education Summit, October 2026, with Dr. Azin Sanjari. Research design and planned evaluation; no efficacy results yet. <a href="assets/kls-full.jpg">Open full size</a>.</p>
+<a href="assets/kls-full.jpg"><img class="poster" src="assets/kls.jpg" alt="Poster: Assisted scores flatter, measuring what a child can do unaided (top half shown; click for the full poster)" width="933" height="1400" loading="lazy"></a>
+<p class="cap">Poster presented at the Khan Lab School AI in Education Summit, October 2026, with Dr. Azin Sanjari. Research design and planned evaluation; no efficacy results yet. <a href="assets/kls-full.jpg">Open the full poster</a>.</p>
 </div>
 </div>
 </div></section>
