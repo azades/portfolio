@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azade Sanjari · Portfolio</title>
+<meta name="description" content="Portfolio of Azade Sanjari: AI learning systems that leave the thinking to the child, and research on measuring what a child can do unaided.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2C2440;--muted:#6E6A75;--purple:#56457F;--deep:#2E2939;--orange:#F27A37;--orange-text:#C0531F;--teal:#0F7C9C;--tint:#EFEDF5;--border:#E3DFEA;--lav:#B3A6D6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:17px}
+h1,h2,h3,.m{font-family:Montserrat,Arial,sans-serif}
+a{color:var(--purple)}a:hover{color:var(--deep)}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.label{font-family:Montserrat,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin:0 0 4px}
+.kicker{font-family:Montserrat,Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--orange-text);margin:0 0 6px}
+nav.top{position:sticky;top:0;z-index:5;background:var(--deep)}
+nav.top .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;min-height:56px}
+nav.top .name{font-family:Montserrat,Arial,sans-serif;font-weight:800;color:#fff;text-decoration:none}
+nav.top ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:8px 0}
+nav.top ul a{color:#E3DFEA;text-decoration:none;font-size:14px;font-family:Montserrat,Arial,sans-serif;font-weight:600}
+nav.top ul a:hover{color:#fff;text-decoration:underline}
+header.hero{background:var(--deep);color:#fff;padding:56px 0 64px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.hero .eyebrow{font-family:Montserrat,Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lav);margin:0 0 18px}
+.hero h1{font-size:56px;line-height:1.02;margin:0 0 20px;font-weight:800}
+.hero .bar{width:56px;height:4px;background:var(--orange);margin:0 0 20px}
+.hero .pitch{font-family:Montserrat,Arial,sans-serif;font-size:22px;line-height:1.35;font-weight:600;margin:0 0 22px}
+.hero .role{color:#E3DFEA;font-size:15px;margin:0 0 18px}
+.hero .links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:14px;text-decoration:none}
+.btn.primary{background:var(--orange);color:var(--deep)}
+.btn.primary:hover{background:#fff;color:var(--deep)}
+.btn.ghost{border:1.5px solid #E3DFEA;color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--deep)}
+.hero figure{margin:0}
+.hero figure img{border-radius:14px}
+.hero figcaption{font-size:13px;color:#E3DFEA;margin-top:10px}
+section{padding:64px 0;border-bottom:1px solid var(--border)}
+section.tint{background:var(--tint)}
+h2{font-size:34px;line-height:1.15;margin:0 0 10px;color:var(--deep);font-weight:800;text-wrap:balance}
+.sub{color:var(--muted);font-size:17px;max-width:820px;margin:0 0 28px;text-wrap:pretty}
+.question{font-family:Montserrat,Arial,sans-serif;font-size:26px;line-height:1.3;font-weight:700;color:var(--deep);max-width:860px;margin:0 0 32px;text-wrap:balance}
+.strands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.strand{border-top:4px solid var(--purple);padding-top:14px}
+.strand:nth-child(2){border-color:var(--orange)}.strand:nth-child(3){border-color:var(--teal)}
+.strand h3{margin:0 0 6px;font-size:20px;color:var(--deep)}
+.strand p{margin:0;font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:36px}
+.fact b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:28px;color:var(--purple)}
+.fact span{font-size:14px;color:var(--muted);line-height:1.4;display:block}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:start}
+.fields{display:flex;flex-direction:column;gap:18px}
+.fields p{margin:0;text-wrap:pretty}
+.fields ul{margin:0;padding-left:20px}
+.fields li{margin:4px 0}
+.media{display:flex;flex-direction:column;gap:10px}
+.media img{border-radius:12px;border:1px solid var(--border)}
+.cap{font-size:14px;color:var(--muted);margin:0 0 14px}
+.status{background:var(--tint);border-radius:10px;padding:12px 16px;font-size:15px}
+section.tint .status{background:#fff}
+.diagram{border:1px solid var(--border);border-radius:14px;padding:20px;background:#fff;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.step{background:var(--tint);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.step.key{background:var(--deep);color:#fff;border-color:var(--deep)}
+.step b{font-family:Montserrat,Arial,sans-serif;font-size:15px;display:block}
+.step span{font-size:14px;line-height:1.45;display:block}
+.arrow{font-size:13px;color:var(--muted);padding:6px 0 6px 18px;display:flex;align-items:center;gap:8px}
+.tiers{display:flex;gap:6px}
+.tiers div{flex:1;text-align:center;border-radius:8px;padding:9px 4px;font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:13px}
+.line{border-left:2px dashed var(--orange);padding-left:18px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.line h3{margin:0;color:var(--orange-text);font-size:19px;line-height:1.25}
+.line p{margin:0;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px}
+section:not(.tint) .card{background:var(--tint);border-color:var(--tint)}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--deep);line-height:1.3}
+.card .who{font-family:Montserrat,Arial,sans-serif;font-size:13px;font-weight:600;color:var(--purple);margin:0 0 8px}
+.card p{margin:0 0 8px;font-size:15px}
+.card ul{margin:0;padding-left:18px;font-size:15px}
+.card li{margin:4px 0}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
+.tile{background:var(--deep);color:#fff;border-radius:14px;padding:20px 22px}
+.tile b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:36px}
+.tile span{font-size:15px;color:#E3DFEA}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px}
+.job{border-bottom:1px solid var(--border);padding:0 0 12px;margin:0 0 14px}
+.job h3{margin:0;font-size:17px;color:var(--deep);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.job h3 small{font-size:13px;color:var(--purple);font-weight:600}
+.job ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.pubs{padding-left:20px;font-size:15px}
+.pubs li{margin:0 0 8px}
+footer{background:var(--deep);color:#E3DFEA;padding:40px 0;font-size:15px}
+footer a{color:#fff}
+@media (max-width:860px){
+.hero-grid,.proj,.two,.diagram{grid-template-columns:minmax(0,1fr)}
+.strands,.cards,.tiles{grid-template-columns:minmax(0,1fr)}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero h1{font-size:44px}h2{font-size:28px}.question{font-size:22px}
+.line{border-left:none;border-top:2px dashed var(--orange);padding:16px 0 0}
+}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Sections"><div class="wrap">
+<a class="name" href="#top">Azade Sanjari</a>
+<ul>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#ignitethinking">IgniteThinking</a></li>
+<li><a href="#isolation">Answer isolation</a></li>
+<li><a href="#measurement">Measurement</a></li>
+<li><a href="#teaching">Teaching</a></li>
+<li><a href="#children">Computing for children</a></li>
+<li><a href="#background">Background</a></li>
+<li><a href="#next">Next</a></li>
+</ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Portfolio · 2026</p>
+<h1>Azade Sanjari</h1>
+<div class="bar"></div>
+<p class="pitch">I build AI that leaves the thinking to the child, and I measure what the child can do alone afterward.</p>
+<p class="role">Co-Founder, CEO and AI Architect, Ignite Curiosity Lab · machine learning engineer and data scientist · learning sciences researcher · educator</p>
+<div class="links">
+<a class="btn primary" href="https://app.ignitecuriosity.ai">Try IgniteThinking</a>
+<a class="btn ghost" href="mailto:azade@ignitecuriosity.ai">azade@ignitecuriosity.ai</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/azadesanjari">LinkedIn</a>
+</div>
+</div>
+<figure>
+<img src="assets/fewest.jpg" alt="IgniteThinking app: the Fewest Colours puzzle at the Ideate step, asking the child for at least two different ideas before testing one" width="1600" height="1249">
+<figcaption>IgniteThinking, live since October 2026. Fewest Colours at the Ideate step: the child proposes two different approaches before testing one. Solution colours masked.</figcaption>
+</figure>
+</div></header>
+
+<section id="overview"><div class="wrap">
+<p class="kicker">One question, three ways in</p>
+<p class="question">When a child gets the right answer with an AI beside them, what has the child learned to do alone?</p>
+<p class="sub">My career has run on two tracks at once: machine learning engineering, and years of education nonprofit work bringing computing to children. Ignite Curiosity Lab, founded in 2025, joins them.</p>
+<div class="strands">
+<div class="strand"><h3>Build</h3><p>AI learning systems for children in which the model is never given the answer, and help arrives only after a real attempt.</p></div>
+<div class="strand"><h3>Measure</h3><p>Records and study designs that separate what a child did with help from what the child can do unaided.</p></div>
+<div class="strand"><h3>Teach</h3><p>Courses and programs that get young people and founders building, from Linux labs in Iran to AI product courses at Stanford.</p></div>
+</div>
+<div class="facts">
+<div class="fact"><b>10+ yrs</b><span>machine learning engineering and data science</span></div>
+<div class="fact"><b>1,500</b><span>students in computer and programming literacy programs I coordinated</span></div>
+<div class="fact"><b>24</b><span>puzzles in the pilot bank of a live app, since October 2026</span></div>
+<div class="fact"><b>2</b><span>workshop papers under double-blind review</span></div>
+<div class="fact"><b>1</b><span>U.S. provisional patent application, sole inventor</span></div>
+</div>
+</div></section>
+
+<section class="tint" id="ignitethinking"><div class="wrap">
+<p class="kicker">Project 1 · 2025 to now · live product</p>
+<h2>IgniteThinking: a learning app where the child does the thinking</h2>
+<p class="sub">Computational thinking and math puzzles for grades 4 and 5, each worked through a six-step design thinking pass: Understand, Define, Ideate, Prototype, Test, Reflect.</p>
+<div class="proj">
+<div class="fields">
+<div><p class="label">What it is</p><p>A web app, live at <a href="https://app.ignitecuriosity.ai">app.ignitecuriosity.ai</a> since October 2026. Each puzzle opens with a story and a question worth answering. A child must make a real attempt before any help arrives, and must propose at least two different ideas before testing one.</p></div>
+<div><p class="label">My role</p><p>Concept, product design and AI architecture. I led the design of the 24-puzzle pilot bank (18 computational thinking, 6 math) with Dr. Azin Sanjari, our learning scientist. Saeed Gilani, our CTO, builds the app.</p></div>
+<div><p class="label">What is new</p><p>Help is a ladder, not an answer: a nudge, then a strategy, then a worked scaffold on an analogous problem, each unlocked only by an attempt. Interactive “Picture it” models, read-aloud on every card, and a Reflect step that closes each puzzle. No points, streaks, timers or leaderboards.</p></div>
+<div class="status"><p class="label">Status and results</p><p>About 10 families used the deployed app; their feedback changed the product. Today every hint a child sees is written and reviewed by educators. The AI guide is specified and in development, not yet tested. No efficacy results yet.</p></div>
+</div>
+<div class="media">
+<img src="assets/home.jpg" alt="IgniteThinking home screen suggesting the warm-up puzzle The Dance Loop" width="1600" height="1006" loading="lazy">
+<p class="cap">Home: the first-visit warm-up, The Dance Loop (find what repeats in a robot’s dance).</p>
+</div>
+</div>
+</div></section>
+
+<section id="isolation"><div class="wrap">
+<p class="kicker">Project 2 · 2026 · architecture and invention</p>
+<h2>Isolation, not instruction</h2>
+<p class="sub">Making answer-withholding a property of the system rather than a request in a prompt, so that an AI guide for children can help without doing the thinking.</p>
+<div class="proj">
+<div class="fields">
+<div><p class="label">What it is</p><p>An architecture for AI tutoring: solution values live in one verification service, the guidance layer receives only diagnosis codes, and a deterministic assistance policy decides which tier of help a child sees.</p></div>
+<div><p class="label">My role</p><p>Sole inventor and architect. I also designed the evaluation plan that governs release.</p></div>
+<div><p class="label">What is new</p><p>An independence gate: a generative component is released only after it passes a leakage test (direct, cumulative across hints, and under adversarial pressure) and a learning test of unaided performance.</p></div>
+<div class="status"><p class="label">Outputs</p><ul>
+<li>U.S. Provisional Patent Application No. 64/182,050, filed October 22, 2026. Applicant: Ignite Curiosity Lab, Inc.</li>
+<li>A workshop paper on this architecture, under double-blind review.</li>
+<li>Grew out of IgniteMath, my earlier prototype pairing large language models with a deterministic math verification engine.</li>
+</ul></div>
+</div>
+<div class="diagram" role="img" aria-label="Diagram: the child's attempt goes to a verification service that holds the solution and returns only correct or not yet plus a diagnosis code; fixed rules then choose a nudge, a strategy or a worked scaffold. The answer never crosses to the guidance layer.">
+<div>
+<p class="label">How help is produced</p>
+<div class="step"><b>1 · The child’s attempt</b><span>Typed or built in the puzzle, before any help is offered.</span></div>
+<div class="arrow" aria-hidden="true">↓ checked by</div>
+<div class="step key"><b>2 · Verification service</b><span>Holds the solution. Returns only “correct” or “not yet” and a diagnosis code.</span></div>
+<div class="arrow" aria-hidden="true">↓ diagnosis code only</div>
+<div class="step"><b>3 · Assistance policy</b><span>Fixed rules written in advance choose the tier. The model does not decide.</span></div>
+<div class="arrow" aria-hidden="true">↓ approved help</div>
+<div class="tiers"><div style="background:var(--lav);color:var(--deep)">Nudge</div><div style="background:var(--purple);color:#fff">Strategy</div><div style="background:var(--orange-text);color:#fff">Worked scaffold</div></div>
+</div>
+<div class="line">
+<h3>The answer never crosses this line</h3>
+<p>Most AI tutors are given the answer and told not to reveal it. Here the guidance layer is built without it.</p>
+<p style="color:var(--muted)">The limit, stated plainly: excluding the key stops direct access, not inference. A model may still work an answer out from the problem, so leakage is tested, not assumed.</p>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="tint" id="measurement"><div class="wrap">
+<p class="kicker">Project 3 · 2026 to now · research design</p>
+<h2>Assisted scores flatter: measuring what a child can do unaided</h2>
+<p class="sub">A correct answer earned with help can overstate what a child can do alone. I design the records and studies that keep those two things apart.</p>
+<div class="proj">
+<div class="fields">
+<div><p class="label">What it is</p><p>In-product logging that ties every attempt to the help that came before it, plus scheduled unaided challenges on new surfaces, with strategy help off, as the protected measure. One rule: falling hint use counts as progress only if unaided performance holds.</p></div>
+<div><p class="label">My role</p><p>Lead on the evaluation design and the logging. I co-design the research pilot with Dr. Azin Sanjari, who leads ethics review and the pilot.</p></div>
+<div><p class="label">What is new</p><p>A non-inferiority release gate for AI features, and a planned three-arm study: a model never given the answer, the same model given it and told to withhold it, and educator-written hints with no model.</p></div>
+<div class="status"><p class="label">Outputs and next steps</p><ul>
+<li>Poster and interactive workshop, Khan Lab School AI in Education Summit, October 2026.</li>
+<li>A workshop paper on in-product unaided probes and the release gate, under double-blind review.</li>
+<li>Supervised research pilot: about 40 children, grades 4 and 5, schools in Arkansas and California, January to March 2027.</li>
+<li>Systematic review of how digital learning environments measure mathematical reasoning, in preparation.</li>
+</ul></div>
+</div>
+<div class="media">
+<a href="assets/kls-full.jpg"><img src="assets/kls.jpg" alt="Poster: Assisted scores flatter, measuring what a child can do unaided" width="933" height="1400" loading="lazy"></a>
+<p class="cap">Poster presented at the Khan Lab School AI in Education Summit, October 2026, with Dr. Azin Sanjari. Research design and planned evaluation; no efficacy results yet. <a href="assets/kls-full.jpg">Open full size</a>.</p>
+</div>
+</div>
+</div></section>
+
+<section id="teaching"><div class="wrap">
+<p class="kicker">Project 4 · teaching and program design</p>
+<h2>Teaching people to build, not just to use</h2>
+<p class="sub">The same rule runs through my teaching as through my software: the learner makes the first real attempt, and the help is designed so the work stays theirs. I am the designer and lead teacher in each.</p>
+<div class="cards">
+<div class="card"><h3>From Idea to Shipped · Stanford LISA</h3><p>I developed and taught a course on AI product development for founders in LISA, the LEAD Incubator and Startup Accelerator at Stanford GSB: from a customer need to a shipped feature.</p><ul><li>Selected as a mentor for Cohort 13; co-mentor of a Cohort 12 founder group, 2026</li><li>Founder in Cohort 11, 2025</li></ul></div>
+<div class="card"><h3>IgniteBuild · high school builders</h3><p>A program I designed for high schoolers on startups, product thinking and building with AI. “Ship something real.”</p><ul><li>Module 1, eight weeks: finding ideas, product sense and taste, building with AI, evaluating AI</li><li>Closes with a showcase: “Build it. Test it. Stand behind it.”</li><li>After each session, a student writes a reflection card and can share it on a School Board</li><li>First school: Khan Lab School; free workshop for its high schoolers, January 2027</li></ul></div>
+<div class="card"><h3>Workshops and teaching</h3><ul><li>“Withholding the answer: Designing help that doesn’t do the thinking.” Interactive workshop, Khan Lab School AI in Education Summit, October 2026</li><li>KarYar, 2022 to 2023: designed and taught an applied data science and machine learning curriculum in Python for underserved learners</li><li>Indiana University Bloomington, 2013 to 2014: assistant instructor for the graduate course Web Programming, School of Informatics and Computing</li><li>Iranian Women in Computing, 2016 to 2018: co-chair of a 500+ member community</li></ul></div>
+</div>
+</div></section>
+
+<section class="tint" id="children"><div class="wrap">
+<p class="kicker">Project 5 · early 2000s to 2025 · nonprofit work</p>
+<h2>Putting computing in children’s hands</h2>
+<p class="sub">For two decades, alongside my engineering career, I built places and programs where children could learn computing by making things.</p>
+<div class="tiles">
+<div class="tile"><b>10</b><span>Bookstops: library and learning centers for ages 3 to 11, established in Iran</span></div>
+<div class="tile"><b>1,500</b><span>students educated in computer literacy and coding through programs I coordinated</span></div>
+<div class="tile"><b>11 to 18</b><span>the ages served by our computer centers</span></div>
+</div>
+<div class="cards">
+<div class="card"><h3>Children of Mehr Foundation</h3><p class="who">2020 to 2025 · Co-founder and executive director</p><ul><li>Established 10 Bookstops and computer centers for ages 11 to 18 in Iran</li><li>Coordinated computer and programming literacy programs that educated 1,500 students in computer literacy and coding, in collaboration with organizations such as Code.org Farsi</li><li>Designed the project-based Code and Creativity program</li><li>Directed program evaluation across centers; managed partnerships, volunteers, curriculum and fundraising</li></ul></div>
+<div class="card"><h3>Schoolinux</h3><p class="who">Early 2000s · Co-founder</p><ul><li>Co-founded the school for open-source software and Linux education within SchoolNet, a program of the Science and Arts Foundation in Iran</li><li>My first experience of teaching computing as something you open up and build with, not just use</li></ul></div>
+<div class="card"><h3>Iranian Women in Computing</h3><p class="who">2016 to 2018 · Co-chair</p><ul><li>Anita Borg Institute community of 500+ students and professionals</li><li>Organized outreach, career panels and conference volunteers</li></ul></div>
+</div>
+</div></section>
+
+<section id="background"><div class="wrap">
+<p class="kicker">Background · 2011 to 2024</p>
+<h2>Machine learning engineering and early research</h2>
+<p class="sub">The engineering under the education work: perception models, data platforms and predictive models, and peer-reviewed papers in information science and NLP.</p>
+<div class="two">
+<div>
+<p class="label">Industry and applied work</p>
+<div class="job"><h3>Zadar Labs · ML engineer and data scientist <small>2020 to 2022</small></h3><ul><li>Built ML pipelines for object detection and classification in software-defined 4D imaging radar, with neural networks and transfer learning</li><li>Automated synthetic radar-image generation and the data pipelines for dataset creation and model training</li></ul></div>
+<div class="job"><h3>Octave Bioscience · data scientist <small>2023 to 2024</small></h3><ul><li>Implemented a medallion data architecture in PySpark on Databricks, from raw biomedical data to analysis-ready datasets</li></ul></div>
+<div class="job"><h3>Indiana University, Decision Support Initiative · data scientist <small>2014 to 2017</small></h3><ul><li>Built predictive enrollment models that informed course planning and admissions; delivered dashboards to university leadership</li></ul></div>
+<p class="label" style="margin-top:20px">Education</p>
+<p style="margin:0;font-size:15px">M.S., Data and Information Science, Indiana University Bloomington · B.S., Software Engineering, University of Guilan · Stanford LEAD program, Stanford GSB (in progress)</p>
+</div>
+<div>
+<p class="label">Peer-reviewed publications</p>
+<ol class="pubs">
+<li>Sanjari, A., and Khazraee, E. (2014). Information diffusion on Twitter: The case of the 2013 Iranian presidential election. ACM Web Science (WebSci ’14). <a href="https://doi.org/10.1145/2615569.2615668">doi</a></li>
+<li>Guo, C., Yu, Y., Sanjari, A., and Liu, X. (2014). Citation role labeling via local, pairwise, and global features. ASIS&amp;T 77th Annual Meeting. <a href="https://doi.org/10.1002/meet.2014.14505101065">doi</a></li>
+<li>Baucom, E., Sanjari, A., Liu, X., and Chen, M. (2013). Mirroring the real world in social media: Twitter, geolocation, and sentiment analysis. UnstructureNLP at CIKM 2013. <a href="https://doi.org/10.1145/2513549.2513559">doi</a></li>
+<li>Khazraee, E., Moaddeli, S., Sanjari, A., and Shakeri, S. (2011). EIAH data model: Semantic interoperability among distributed digital repositories. Aslib Proceedings, 63(1). <a href="https://doi.org/10.1108/00012531111103777">doi</a></li>
+</ol>
+<p class="label" style="margin-top:20px">Tools</p>
+<p style="margin:0;font-size:15px">Python, scikit-learn, TensorFlow, Keras, SQL, R, PySpark, Databricks, Pandas, Google Cloud (Vertex AI), AWS; LLM application architecture; multi-turn adversarial LLM evaluation; experimental design and inter-rater reliability</p>
+</div>
+</div>
+</div></section>
+
+<section class="tint" id="next"><div class="wrap">
+<p class="kicker">Next</p>
+<h2>Benchmarking AI’s impact on how children think</h2>
+<p class="sub">I want to study, at child scale, whether an AI that helps also leaves the learner able to do the work alone, and to build tools that make that measurable.</p>
+<div class="two">
+<div class="fields">
+<div><p class="label">A first project</p><p>Extend AI impact benchmarking from simulated conversations to children’s real problem solving. Pair model-side tests (does the tutor shortcut the child’s thinking, directly or across a sequence of hints?) with child-side unaided probes (on a new problem, with the help gone, what can the child do?), and ask when the two disagree.</p></div>
+<div><p class="label">Why now</p><p><a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the MIT Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models. Children in fourth grade are already using these tools.</p></div>
+<div><p class="label">What I bring</p><ul><li>A live children’s learning app whose event log ties every attempt to the help before it, ready to serve as a research instrument</li><li>An answer-isolated architecture, so “told to withhold” and “never given the answer” can be compared</li><li>Ten years of ML engineering, to prototype fast</li><li>Two decades of working with children, schools and educators</li></ul></div>
+</div>
+<div class="fields">
+<p class="label">Where this work fits at the MIT Media Lab</p>
+<div class="card"><h3>Cyborg Psychology</h3><p class="who">Pat Pataranutaporn</p><p>Its 2026 to 2027 track on cognitive augmentation and benchmarking AI’s impact on human learning: learning versus shortcutting thinking.</p></div>
+<div class="card"><h3>Fluid Interfaces</h3><p class="who">Pattie Maes</p><p>Systems that support cognitive skills such as learning and critical thinking, evaluated with rigorous methods.</p></div>
+<div class="card"><h3>Personal Robots</h3><p class="who">Cynthia Breazeal</p><p>AI-supported learning and AI literacy for K-12 learners.</p></div>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p style="margin:0 0 6px"><strong style="color:#fff;font-family:Montserrat,Arial,sans-serif">Azade Sanjari</strong> · <a href="mailto:azade@ignitecuriosity.ai">azade@ignitecuriosity.ai</a> · <a href="https://www.linkedin.com/in/azadesanjari">linkedin.com/in/azadesanjari</a> · <a href="https://www.ignitecuriosity.ai">ignitecuriosity.ai</a></p>
+<p style="margin:0;font-size:13px">Last updated November 2026.</p>
+</div></footer>
+</body>
+</html>
