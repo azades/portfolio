@@ -106,6 +106,14 @@ section.tint .status{background:#fff}
 .measure b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:14px;color:var(--deep)}
 .measure small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:Montserrat,Arial,sans-serif}
 .note{font-size:14px;color:var(--muted);margin:14px 0 0}
+.mq{margin:36px 0 0;padding:0 0 0 20px;border-left:4px solid var(--orange)}
+.mq p{font-family:Montserrat,Arial,sans-serif;font-size:21px;line-height:1.4;font-weight:700;color:var(--deep);margin:0 0 6px;max-width:820px}
+.mq cite{font-style:normal;font-size:14px;color:var(--muted)}
+.stages{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:6px}
+.stage{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:14px}
+.stage b{display:inline;margin-right:8px;font-family:Montserrat,Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-text);margin-bottom:4px}
+.rqs{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.rqs li{font-size:15px}.rqs b{font-family:Montserrat,Arial,sans-serif;color:var(--orange-text);margin-right:6px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px}
 section:not(.tint) .card{background:var(--tint);border-color:var(--tint)}
@@ -137,7 +145,7 @@ footer{background:var(--deep);color:#E3DFEA;padding:40px 0;font-size:15px}
 footer a{color:#fff}
 @media (max-width:860px){
 .hero-grid,.proj,.two,.diagram{grid-template-columns:minmax(0,1fr)}
-.strands,.cards,.tiles,.arms,.measures{grid-template-columns:minmax(0,1fr)}
+.strands,.cards,.tiles,.arms,.measures,.stages{grid-template-columns:minmax(0,1fr)}
 .facets{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pair-grid{grid-template-columns:minmax(0,1fr)}
 .bridge{flex-direction:row;padding:4px 0}.bridge span.arr{transform:rotate(90deg)}
@@ -190,6 +198,7 @@ nav.top{position:static}
 <div class="strand"><h3>Measure</h3><p>Records and study designs that separate what a child did with help from what the child can do unaided. <a href="#measurement">See the measure</a></p></div>
 <div class="strand"><h3>Teach</h3><p>Courses and programs that get young people and founders building, from Linux labs in Iran to AI product courses at Stanford. <a href="#teaching">See the teaching</a></p></div>
 </div>
+<blockquote class="mq"><p>“The best learning technology leads a child to say ‘I figured it out,’ not ‘the AI told me.’”</p><cite>From my 2030 Manifesto, September 2026</cite></blockquote>
 </div></section>
 
 <div id="work"></div>
@@ -208,6 +217,12 @@ nav.top{position:static}
 <div class="media">
 <img src="assets/home.jpg" alt="IgniteThinking home screen suggesting the warm-up puzzle The Dance Loop" width="1600" height="719" loading="lazy">
 <p class="cap">Home: the first-visit warm-up, The Dance Loop (find what repeats in a robot’s dance).</p>
+<p class="label" style="margin-top:6px">How AI enters the app, in stages</p>
+<div class="stages">
+<div class="stage"><b>Today</b>Every hint a child sees is written and reviewed by educators. No model generates guidance.</div>
+<div class="stage"><b>Next</b>AI drafts hint variations offline from approved puzzle material. No child text; an educator reviews every variation.</div>
+<div class="stage"><b>Later, selectively</b>Live phrasing only in puzzle families where it beats reviewed hints and does not lower what children can do alone. Live AI must earn its place twice.</div>
+</div>
 </div>
 </div>
 </div></section>
@@ -241,6 +256,7 @@ nav.top{position:static}
 <div class="line">
 <h3>The answer never crosses this line</h3>
 <p>Most AI tutors are given the answer and told not to reveal it. Here the guidance layer is built without it.</p>
+<p>Before any AI release: it is built without the answer, it only phrases help our educators approved, every line in the first AI release is read by a learning scientist, and live phrasing ships only after it passes a leakage test and a learning test.</p>
 <p style="color:var(--muted)">The limit, stated plainly: excluding the key stops direct access, not inference. A model may still work an answer out from the problem, so leakage is tested, not assumed.</p>
 </div>
 </div>
@@ -255,12 +271,12 @@ nav.top{position:static}
 <div class="proj">
 <div class="fields">
 <div><p class="label">What it is</p><p>In-product logging that ties every attempt to the help that came before it, plus scheduled unaided challenges with strategy help off, as the protected measure. One rule: falling hint use counts as progress only if unaided performance holds.</p></div>
-<div><p class="label">My role</p><p>Lead on the evaluation design and the logging. I co-design the research pilot with Dr. Azin Sanjari, who leads ethics review and the pilot.</p></div>
+<div><p class="label">My role</p><p>Lead on the evaluation design and the logging. Dr. Azin Sanjari and I jointly chose the core measure: unfamiliar follow-up puzzles with hints off, scoring the child’s first response. She leads ethics review and the pilot.</p></div>
 <div><p class="label">What is new</p><p>Practice and measurement are paired on purpose: each challenge a child solves with help has a matched challenge that uses the same reasoning on a new surface, met with no strategy help (example below).</p></div>
 </div>
 <div class="status"><p class="label">Outputs and next steps</p><ul>
-<li>Poster and interactive workshop, Khan Lab School AI in Education Summit, October 2026. <a href="assets/kls-full.jpg">See the poster</a></li>
-<li>A workshop paper on in-product unaided probes and a non-inferiority release gate, under double-blind review.</li>
+<li>Poster and interactive workshop, Khan Lab AI Summit, October 2026. <a href="assets/kls-full.jpg">See the poster</a></li>
+<li>A paper on in-product unaided probes and a non-inferiority release gate for AI features, in preparation.</li>
 <li>Supervised research pilot: about 40 children, grades 4 and 5, schools in Arkansas and California, January to March 2027.</li>
 <li>Systematic review of how digital learning environments measure mathematical reasoning, in preparation.</li>
 </ul></div>
@@ -314,23 +330,30 @@ nav.top{position:static}
 
 <section id="research"><div class="wrap">
 <p class="kicker">Research proposal</p>
-<h2>Does it matter whether the AI holds the answer?</h2>
-<p class="sub">I want to study, at child scale, whether an AI that helps also leaves the learner able to do the work alone, and to build tools that make that measurable.</p>
-<div class="rq"><p class="label">Research question</p><p>Does an AI tutor that is never given the answer leave children better able to solve a new problem on their own than a tutor that has the answer and is told to withhold it?</p></div>
+<h2>Withheld by design or by instruction?</h2>
+<p class="sub">AI guidance and independent reasoning in grades 4 and 5. Co-developed with Dr. Azin Sanjari (University of Central Arkansas, proposed PI) and Dr. Shiva Houshmand (Santa Clara University, co-PI) as a proposal to NSF’s STEM K-12 program, with me as co-PI for Ignite Curiosity Lab. In development; not funded.</p>
+<div class="rq"><p class="label">Central question</p><p>Does an AI guide that is never given the answer leave children better able to reason on their own than the same guide given the answer and told not to reveal it?</p></div>
 <div class="two">
 <div class="fields">
-<div><p class="label">Study design: three arms, same puzzles, same interface</p>
+<div><p class="label">Three conditions, same puzzles, interface, help structure, pacing and time</p>
 <div class="arms">
-<div class="arm"><b>A</b><span>AI guide never given the answer</span></div>
-<div class="arm"><b>B</b><span>The same AI given the answer and told to withhold it</span></div>
-<div class="arm"><b>C</b><span>No AI: educator-written hints only</span></div>
+<div class="arm"><b>A</b><span>AI guide never given the answer: the solution is absent from its prompt and context</span></div>
+<div class="arm"><b>B</b><span>The same guide, with the same instructions, also given the answer</span></div>
+<div class="arm"><b>C</b><span>Educator-written hints, no conversational AI</span></div>
 </div></div>
-<div><p class="label">Primary outcome</p><p>Unfamiliar challenges solved with no strategy help, like the Relay Team above. Alongside it, model-side tests ask whether each tutor shortcuts the child’s thinking, directly or across a sequence of hints.</p></div>
-<div><p class="label">Status</p><p>Planned. It follows the supervised feasibility pilot (January to March 2027), which tests whether the study runs reliably and the measures behave.</p></div>
-<div><p class="label">Why now</p><p><a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the MIT Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models. Children in fourth grade are already using these tools.</p></div>
+<div><p class="label">Four research questions</p><ul class="rqs">
+<li><b>RQ1</b>Do the conditions differ in help-seeking and self-regulation: independent attempts, help requested, and change in reliance over time?</li>
+<li><b>RQ2</b>Do they differ in independent reasoning: unfamiliar challenges without the guide, an external computational thinking test, and the quality of children’s justifications?</li>
+<li><b>RQ3</b>Does withholding the answer by design reduce persistence or enjoyment?</li>
+<li><b>RQ4</b>For whom, and at which difficulty levels, do differences appear?</li>
+</ul></div>
+<div><p class="label">How reasoning is measured</p><p>A rubric informed by Jeannotte and Kieran’s (2017) model of mathematical reasoning, applied by two raters blind to condition, scoring process, quality and accuracy separately. In-app events locate episodes and record help but are not read as reasoning. Adversarial leakage testing, led by Dr. Houshmand independently of Ignite, makes the A versus B difference measured, not assumed.</p></div>
+<div><p class="label">Plan</p><p>Year 1 builds and validates the measures; Year 2 runs the randomized comparison; Year 3 replicates it. Hypotheses and analysis are pre-registered, and measures, codebooks and the leakage test suite are released openly. First step: the supervised two-site pilot in early 2027.</p></div>
 </div>
 <div class="fields">
-<div><p class="label">What I bring</p><ul><li>A live children’s learning app whose event log ties every attempt to the help before it, ready to serve as a research instrument</li><li>An answer-isolated architecture, so “told to withhold” and “never given the answer” can be compared directly</li><li>Ten years of ML engineering, to prototype fast</li><li>Two decades of working with children, schools and educators</li></ul></div>
+<div><p class="label">Why now</p><p>In a randomized study of about 1,000 high school math students, unrestricted AI help improved assisted practice but cut later unaided exam performance by 17%, while a version that gave hints instead of answers showed no significant drop (Bastani et al., <i>PNAS</i>, 2025). Causal evidence is scarce: 52 of 1,686 papers in Stanford SCALE’s November 2026 review, five of them on US K-12 students. No study we have found tests an AI guide that is never given the answer.</p></div>
+<div><p class="label">What I would build at the Media Lab</p><p>The study above measures children. The other half is the model: a child-scale benchmark that tests whether a tutor shortcuts a child’s thinking, directly or across a sequence of hints, and checks those model scores against what children then do unaided. <a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models.</p></div>
+<div><p class="label">Long-term aim</p><p>A public body of research on how humans should learn when intelligence is abundant, that teachers, researchers, designers, parents and policymakers can use without buying anything.</p></div>
 <p class="label">Where this work fits at the MIT Media Lab</p>
 <div class="card"><h3>Cyborg Psychology</h3><p class="who">Pat Pataranutaporn</p><p>Its 2026 to 2027 track on cognitive augmentation and benchmarking AI’s impact on human learning: learning versus shortcutting thinking.</p></div>
 <div class="card"><h3>Fluid Interfaces</h3><p class="who">Pattie Maes</p><p>Systems that support cognitive skills such as learning and critical thinking, evaluated with rigorous methods.</p></div>
@@ -346,7 +369,7 @@ nav.top{position:static}
 <div class="cards">
 <div class="card"><h3>From Idea to Shipped · Stanford LISA</h3><p>I developed and taught a course on AI product development for founders in LISA, the LEAD Incubator and Startup Accelerator at Stanford GSB: from a customer need to a shipped feature.</p><ul><li>Selected as a mentor for Cohort 13; co-mentor of a Cohort 12 founder group, 2026</li><li>Founder in Cohort 11, 2025</li></ul></div>
 <div class="card"><h3>IgniteBuild · high school builders</h3><p>A program I designed for high schoolers on startups, product thinking and building with AI. “Ship something real.”</p><ul><li>Module 1, eight weeks: finding ideas, product sense and taste, building with AI, evaluating AI</li><li>Closes with a showcase: “Build it. Test it. Stand behind it.”</li><li>After each session, a student writes a reflection card and can share it on a School Board</li><li>First school: Khan Lab School; free workshop for its high schoolers, January 2027</li></ul></div>
-<div class="card"><h3>Workshops and teaching</h3><ul><li>“Withholding the answer: Designing help that doesn’t do the thinking.” Interactive workshop, Khan Lab School AI in Education Summit, October 2026</li><li>KarYar, 2022 to 2023: designed and taught an applied data science and machine learning curriculum in Python for underserved learners</li><li>Indiana University Bloomington, 2013 to 2014: assistant instructor for the graduate course Web Programming, School of Informatics and Computing</li><li>Iranian Women in Computing, 2016 to 2019: co-chair of a 500+ member community</li></ul></div>
+<div class="card"><h3>Workshops and teaching</h3><ul><li>“Withholding the answer: Designing help that doesn’t do the thinking.” Interactive workshop, Khan Lab AI Summit, October 2026</li><li>NCTM 2027 Annual Meeting, Orlando: workshop proposal submitted, “Redesigning AI in Math Education: How to Protect Struggle and Promote Reasoning” (sole presenter)</li><li>KarYar, 2022 to 2023: designed and taught an applied data science and machine learning curriculum in Python for underserved learners</li><li>Indiana University Bloomington, 2013 to 2014: assistant instructor for the graduate course Web Programming, School of Informatics and Computing</li><li>Iranian Women in Computing, 2016 to 2019: co-chair of a 500+ member community</li></ul></div>
 </div>
 </div></section>
 
@@ -355,12 +378,12 @@ nav.top{position:static}
 <h2>Putting computing in children’s hands</h2>
 <p class="sub">For two decades, alongside my engineering career, I built places and programs where children could learn computing by making things.</p>
 <div class="tiles">
-<div class="tile"><b>10</b><span>Bookstops: library and learning centers for ages 3 to 11, established in Iran</span></div>
-<div class="tile"><b>1,500</b><span>students educated in computer literacy and coding through programs I coordinated</span></div>
-<div class="tile"><b>11 to 18</b><span>the ages served by our computer centers</span></div>
+<div class="tile"><b>8</b><span>Bookstops: library and learning centers for ages 3 to 11, established in Iran</span></div>
+<div class="tile"><b>7</b><span>computer centers for ages 11 to 18</span></div>
+<div class="tile"><b>1,500</b><span>students reached by the computer and programming literacy programs I coordinated</span></div>
 </div>
 <div class="cards">
-<div class="card"><h3>Children of Mehr Foundation</h3><p class="who">2020 to 2025 · Co-founder and executive director</p><ul><li>Established 10 Bookstops and computer centers for ages 11 to 18 in Iran</li><li>Coordinated computer and programming literacy programs that educated 1,500 students in computer literacy and coding, in collaboration with organizations such as Code.org Farsi</li><li>Designed the project-based Code and Creativity program</li><li>Directed program evaluation across centers; managed partnerships, volunteers, curriculum and fundraising</li></ul></div>
+<div class="card"><h3>Children of Mehr Foundation</h3><p class="who">2020 to 2025 · Co-founder and executive director</p><ul><li>One of a small team of four or five that did the strategy, executive direction, logistics and fundraising to build 8 Bookstops and 7 computer centers in Iran</li><li>Defined the computing program myself and trained its teachers: beyond coding, algorithmic thinking and problem solving, and how to guide students to think about the problems they solve</li><li>Students worked through Code.org puzzles and explained a solution in their own words before turning it into an algorithm</li><li>Coordinated computer and programming literacy programs that reached 1,500 students, in collaboration with organizations such as Code.org Farsi; designed the project-based Code and Creativity program</li></ul></div>
 <div class="card"><h3>Schoolinux</h3><p class="who">Early 2000s · Co-founder</p><ul><li>Co-founded the school for open-source software and Linux education within SchoolNet, a program of the Science and Arts Foundation in Iran</li><li>My first experience of teaching computing as something you open up and build with, not just use</li></ul></div>
 <div class="card"><h3>Iranian Women in Computing</h3><p class="who">2016 to 2019 · Co-chair</p><ul><li>Anita Borg Institute community of 500+ students and professionals</li><li>Organized outreach, career panels and conference volunteers</li></ul></div>
 </div>
@@ -373,8 +396,9 @@ nav.top{position:static}
 <div class="two">
 <div>
 <p class="label">Industry and applied work</p>
-<div class="job"><h3>Zadar Labs · ML engineer and data scientist <small>2020 to 2022</small></h3><ul><li>Built ML pipelines for object detection and classification in software-defined 4D imaging radar, with neural networks and transfer learning</li><li>Automated synthetic radar-image generation and the data pipelines for dataset creation and model training</li></ul></div>
 <div class="job"><h3>Octave Bioscience · data scientist <small>2023 to 2024</small></h3><ul><li>Implemented a medallion data architecture in PySpark on Databricks, from raw biomedical data to analysis-ready datasets</li></ul></div>
+<div class="job"><h3>Zadar Labs · ML engineer and data scientist <small>2020 to 2022</small></h3><ul><li>Built ML pipelines for object detection and classification in software-defined 4D imaging radar, with neural networks and transfer learning</li><li>Automated synthetic radar-image generation and the data pipelines for dataset creation and model training</li></ul></div>
+<div class="job"><h3>Springboard · Data Science Fellow <small>2019 to 2020</small></h3></div>
 <div class="job"><h3>Indiana University, Decision Support Initiative · data scientist <small>2014 to 2017</small></h3><ul><li>Built predictive enrollment models that informed course planning and admissions; delivered dashboards to university leadership</li></ul></div>
 <p class="label" style="margin-top:20px">Education</p>
 <p style="margin:0;font-size:15px">M.S., Information and Data Science, Indiana University Bloomington · B.S., Software Engineering, University of Guilan · Stanford LEAD program, Stanford GSB (in progress)</p>
