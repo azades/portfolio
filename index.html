@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Azade Sanjari · Portfolio</title>
-<meta name="description" content="Portfolio of Azade Sanjari: learning tools that ask children to try first, and studies of whether AI guidance helps them solve new problems on their own.">
+<meta name="description" content="Portfolio of Azade Sanjari: learning tools that ask children to try first, and studies that test what they can then do alone, so children grow up with powerful AI and still do their own thinking.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#2C2440;--muted:#6E6A75;--purple:#56457F;--deep:#2E2939;--orange:#F27A37;--orange-text:#C0531F;--teal:#0F7C9C;--tint:#EFEDF5;--border:#E3DFEA;--lav:#B3A6D6}
+:root{--ink:#2C2440;--muted:#6E6A75;--purple:#56457F;--deep:#2E2939;--orange:#F27A37;--orange-text:#C0531F;--teal:#0F7C9C;--teal-line:#2F8CA8;--tint:#EFEDF5;--border:#E3DFEA;--lav:#B3A6D6}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 section,header.hero{scroll-margin-top:64px}
@@ -58,7 +58,7 @@ h2{font-size:34px;line-height:1.15;margin:0 0 10px;color:var(--deep);font-weight
 .question{font-family:Montserrat,Arial,sans-serif;font-size:26px;line-height:1.3;font-weight:700;color:var(--deep);max-width:860px;margin:0 0 32px;text-wrap:balance}
 .strands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .strand{border-top:4px solid var(--purple);padding-top:14px}
-.strand:nth-child(2){border-color:var(--orange)}.strand:nth-child(3){border-color:var(--teal)}
+.strand:nth-child(2){border-color:var(--orange)}.strand:nth-child(3){border-color:var(--teal-line)}
 .strand h3{margin:0 0 6px;font-size:20px;color:var(--deep)}
 .strand p{margin:0;font-size:16px}
 .strand a{font-family:Montserrat,Arial,sans-serif;font-size:14px;font-weight:700}
@@ -101,7 +101,7 @@ section.tint .status{background:#fff}
 .facet{background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:14px}
 .facet b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:13px;color:var(--deep);margin-bottom:2px}
 .measures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
-.measure{border-top:3px solid var(--purple);padding-top:10px;font-size:14px}
+.measure{border-top:3px solid var(--teal-line);padding-top:10px;font-size:14px}
 .measure:first-child{border-color:var(--orange)}
 .measure b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:14px;color:var(--deep)}
 .measure small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:Montserrat,Arial,sans-serif}
@@ -123,11 +123,25 @@ section:not(.tint) .card{background:var(--tint);border-color:var(--tint)}
 .card ul{margin:0;padding-left:18px;font-size:15px}
 .card li{margin:4px 0}
 .arms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 0}
-.arm{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.arm{background:#fff;border:1px solid var(--teal-line);border-radius:12px;padding:14px 16px}
 .arm b{font-family:Montserrat,Arial,sans-serif;font-size:22px;color:var(--orange-text);display:block}
 .arm span{font-size:15px}
 .rq{background:var(--deep);color:#fff;border-radius:14px;padding:22px 24px;margin:0 0 28px}
-.rq .label{color:var(--lav)}
+.rq .label,section:not(.tint) .rq .label{color:var(--lav)}
+section:not(.tint) .label{color:var(--teal)}
+section:not(.tint) .status .label,section:not(.tint) .card .label,section:not(.tint) .also .label{color:var(--purple)}
+section h2::after{content:"";display:block;width:56px;height:4px;background:var(--teal-line);margin-top:14px}
+.builds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:8px 0 0}
+.build{background:#fff;border:1px solid var(--border);border-top:4px solid var(--teal-line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.build .chip{font-family:Montserrat,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-text);margin:0}
+.build h3{margin:0;font-size:19px;line-height:1.25;color:var(--deep);text-wrap:balance}
+.build p{margin:0;font-size:15px;text-wrap:pretty}
+.build .myq{color:var(--teal)}.build .myq b{font-family:Montserrat,Arial,sans-serif}
+.also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0 0}
+.also div{background:var(--tint);border-radius:14px;padding:18px 20px}
+.also .label{color:var(--purple)}
+.also p{margin:0;font-size:15px}
+.also p.label{font-size:12px;margin:0 0 4px}
 .rq p.label{font-size:12px;line-height:1.4;margin:0 0 8px}
 .rq p{font-family:Montserrat,Arial,sans-serif;font-size:22px;line-height:1.35;font-weight:700;margin:0}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
@@ -145,7 +159,7 @@ footer{background:var(--deep);color:#E3DFEA;padding:40px 0;font-size:15px}
 footer a{color:#fff}
 @media (max-width:860px){
 .hero-grid,.proj,.two,.diagram{grid-template-columns:minmax(0,1fr)}
-.strands,.cards,.tiles,.arms,.measures,.stages{grid-template-columns:minmax(0,1fr)}
+.strands,.cards,.tiles,.arms,.measures,.stages,.builds,.also{grid-template-columns:minmax(0,1fr)}
 .facets{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pair-grid{grid-template-columns:minmax(0,1fr)}
 .bridge{flex-direction:row;padding:4px 0}.bridge span.arr{transform:rotate(90deg)}
@@ -162,6 +176,7 @@ nav.top{position:static}
 <a class="name" href="#top">Azade Sanjari</a>
 <ul>
 <li><a href="#work">Work</a></li>
+<li><a href="#build">What I want to build</a></li>
 <li><a href="#research">Research proposal</a></li>
 <li><a href="#background">Background</a></li>
 <li><a href="#contact">Contact</a></li>
@@ -173,7 +188,7 @@ nav.top{position:static}
 <p class="eyebrow">Portfolio · 2026</p>
 <h1>Azade Sanjari</h1>
 <div class="bar"></div>
-<p class="pitch">I build learning tools that ask children to try first. I design studies to test whether AI guidance helps them solve new problems on their own.</p>
+<p class="pitch">I want children to grow up with powerful AI and still do their own thinking. I build learning tools that ask them to try first, and studies that test what they can then do alone.</p>
 <p class="role">Co-Founder, CEO and AI Architect, Ignite Curiosity Lab · machine learning engineer and data scientist · learning sciences researcher · educator</p>
 <div class="links">
 <a class="btn primary" href="https://www.ignitecuriosity.ai/ignitethinking/#try">Try a sample puzzle</a>
@@ -192,7 +207,7 @@ nav.top{position:static}
 <section id="overview"><div class="wrap">
 <p class="kicker">One question, three ways in</p>
 <p class="question">When a child gets the right answer with an AI beside them, what has the child learned to do alone?</p>
-<p class="sub">My career has run on two tracks at once: machine learning engineering, and years of education nonprofit work bringing computing to children. Ignite Curiosity Lab, founded in 2025, joins them.</p>
+<p class="sub">My career has run on two tracks at once: machine learning engineering, and years of nonprofit work bringing computing to children. Ignite Curiosity Lab joins them: AI learning experiences that build independent reasoning in K-12 students, starting with grades 4 and 5.</p>
 <div class="strands">
 <div class="strand"><h3>Build</h3><p>AI learning systems for children in which the model is never given the answer, and help arrives only after a real attempt. <a href="#ignitethinking">See the app</a></p></div>
 <div class="strand"><h3>Measure</h3><p>Records and study designs that separate what a child did with help from what the child can do unaided. <a href="#measurement">See the measure</a></p></div>
@@ -251,7 +266,7 @@ nav.top{position:static}
 <div class="arrow" aria-hidden="true">↓ diagnosis code only</div>
 <div class="step"><b>3 · Assistance policy</b><span>Fixed rules written in advance choose the tier. The model does not decide.</span></div>
 <div class="arrow" aria-hidden="true">↓ approved help</div>
-<div class="tiers"><div style="background:var(--lav);color:var(--deep)">Nudge</div><div style="background:var(--purple);color:#fff">Strategy</div><div style="background:var(--orange-text);color:#fff">Worked scaffold</div></div>
+<div class="tiers"><div style="background:var(--lav);color:var(--deep)">Nudge</div><div style="background:var(--teal);color:#fff">Strategy</div><div style="background:var(--orange-text);color:#fff">Worked scaffold</div></div>
 </div>
 <div class="line">
 <h3>The answer never crosses this line</h3>
@@ -328,7 +343,23 @@ nav.top{position:static}
 </div>
 </div></section>
 
-<section id="research"><div class="wrap">
+<section id="build"><div class="wrap">
+<p class="kicker">What I want to build · kindergarten to grade 12</p>
+<h2>Tools that leave the “aha” with the child</h2>
+<p class="sub">I want children to grow up surrounded by powerful AI and stay curious enough to ask their own questions, confident enough to form their own ideas, and able to reason when the machine is wrong. These are things I want to build and study for them.</p>
+<div class="builds">
+<div class="build"><p class="chip">Designed · not built</p><h3>A memory that makes the child’s memory work harder</h3><p>Most AI memory exists so a person re-explains less. For a nine-year-old I want the reverse: a system that remembers a child’s reasoning so it can ask the child to rebuild it.</p><p class="myq"><b>My question: </b>If a guide always holds how you solved it last time, do children keep the method or only the guide?</p></div>
+<div class="build"><p class="chip">First map built · K to 6</p><h3>A map of ideas from kindergarten to grade 12</h3><p>Every puzzle tied to the math idea and the thinking skill beneath it, so the next challenge is within reach and a stuck child can step back to the idea that was missing. So far: 177 K-6 math standards, 307 prerequisite links and 10 thinking skills, with all 24 puzzles mapped.</p><p class="myq"><b>My question: </b>Can a map suggest the next challenge without narrowing what a child gets to try?</p></div>
+<div class="build"><p class="chip">Future plan</p><h3>Children who design puzzles for other children</h3><p>A ladder: repair a broken puzzle, change one rule, then invent your own. Test it with classmates, predict where they will get stuck, and share it with another class.</p><p class="myq"><b>My question: </b>Does designing for another mind deepen a child’s reasoning more than solving does?</p></div>
+</div>
+<div class="also">
+<div><p class="label">The adults around the child</p><p>Parents and teachers see what a child tried and what help was used, never a mastery percentage. Technology should not make the teacher smaller.</p></div>
+<div><p class="label">How I will know</p><p>None of this is in the app today. Each idea earns its place by one test: what children can then do on their own, without it.</p></div>
+</div>
+<p class="note">Grounding: Sparrow, Liu and Wegner (2011) on memory when information stays available; Bjork and Bjork (2011) on desirable difficulties.</p>
+</div></section>
+
+<section class="tint" id="research"><div class="wrap">
 <p class="kicker">Research proposal</p>
 <h2>Withheld by design or by instruction?</h2>
 <p class="sub">AI guidance and independent reasoning in grades 4 and 5. Co-developed with Dr. Azin Sanjari (University of Central Arkansas, proposed PI) and Dr. Shiva Houshmand (Santa Clara University, co-PI) as a proposal to NSF’s STEM K-12 program, with me as co-PI for Ignite Curiosity Lab. In development; not funded.</p>
@@ -352,17 +383,17 @@ nav.top{position:static}
 </div>
 <div class="fields">
 <div><p class="label">Why now</p><p>In a randomized study of about 1,000 high school math students, unrestricted AI help improved assisted practice but cut later unaided exam performance by 17%, while a version that gave hints instead of answers showed no significant drop (Bastani et al., <i>PNAS</i>, 2025). Causal evidence is scarce: 52 of 1,686 papers in Stanford SCALE’s November 2026 review, five of them on US K-12 students. No study we have found tests an AI guide that is never given the answer.</p></div>
-<div><p class="label">What I would build at the Media Lab</p><p>The study above measures children. The other half is the model: a child-scale benchmark that tests whether a tutor shortcuts a child’s thinking, directly or across a sequence of hints, and checks those model scores against what children then do unaided. <a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models.</p></div>
+<div><p class="label">What I would build at the Media Lab</p><p>The study above measures children. The other half is the model: a child-scale benchmark that tests whether a tutor shortcuts a child’s thinking, directly or across a sequence of hints, and checks those model scores against what children then do unaided. <a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models. The builds above are the designs I would test with it.</p></div>
 <div><p class="label">Long-term aim</p><p>A public body of research on how humans should learn when intelligence is abundant, that teachers, researchers, designers, parents and policymakers can use without buying anything.</p></div>
 <p class="label">Where this work fits at the MIT Media Lab</p>
-<div class="card"><h3>Cyborg Psychology</h3><p class="who">Pat Pataranutaporn</p><p>Its 2026 to 2027 track on cognitive augmentation and benchmarking AI’s impact on human learning: learning versus shortcutting thinking.</p></div>
+<div class="card"><h3>Cyborg Psychology</h3><p class="who">Pat Pataranutaporn</p><p>Its 2026 to 2027 track on cognitive augmentation and benchmarking AI’s impact on learning. When does AI support learning and when does it replace productive struggle? How do we measure offloading, metacognition, transfer and retention, starting with young children? The long view is my question too: what a generation raised alongside AI tutors will be able to do.</p></div>
 <div class="card"><h3>Fluid Interfaces</h3><p class="who">Pattie Maes</p><p>Systems that support cognitive skills such as learning and critical thinking, evaluated with rigorous methods.</p></div>
 <div class="card"><h3>Personal Robots</h3><p class="who">Cynthia Breazeal</p><p>AI-supported learning and AI literacy for K-12 learners.</p></div>
 </div>
 </div>
 </div></section>
 
-<section class="tint" id="teaching"><div class="wrap">
+<section id="teaching"><div class="wrap">
 <p class="kicker">Project 4 · teaching and program design</p>
 <h2>Teaching people to build, not just to use</h2>
 <p class="sub">The same rule runs through my teaching as through my software: the learner makes the first real attempt, and the help is designed so the work stays theirs. I am the designer and lead teacher in each.</p>
@@ -373,7 +404,7 @@ nav.top{position:static}
 </div>
 </div></section>
 
-<section id="children"><div class="wrap">
+<section class="tint" id="children"><div class="wrap">
 <p class="kicker">Project 5 · early 2000s to 2025 · nonprofit work</p>
 <h2>Putting computing in children’s hands</h2>
 <p class="sub">For two decades, alongside my engineering career, I built places and programs where children could learn computing by making things.</p>
@@ -389,7 +420,7 @@ nav.top{position:static}
 </div>
 </div></section>
 
-<section class="tint" id="background"><div class="wrap">
+<section id="background"><div class="wrap">
 <p class="kicker">Background · 2011 to 2024</p>
 <h2>Machine learning engineering and early research</h2>
 <p class="sub">The engineering under the education work: perception models, data platforms and predictive models, and peer-reviewed papers in information science and NLP.</p>
