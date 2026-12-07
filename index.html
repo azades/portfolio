@@ -142,6 +142,7 @@ section.brief{background:var(--deep);color:#fff}
 .brief h2{color:#fff;max-width:22ch}
 .brief h2::after{background:var(--orange)}
 .brief .lead{font-size:20px;line-height:1.5;max-width:860px;margin:18px 0 14px;color:#fff}
+.brief .lead+.lead{margin-top:0}
 .brief .next{max-width:860px;margin:0;color:#E3DFEA}
 .brief a{color:#fff}
 .fig{margin:0;overflow-x:auto}
@@ -231,7 +232,7 @@ nav.top ul a{white-space:nowrap}
 <p class="question">When a child gets the right answer with an AI beside them, what has the child learned to do alone?</p>
 <p class="sub">My career has run on two tracks at once: machine learning engineering, and years of nonprofit work bringing computing to children. Ignite Curiosity Lab joins them: AI learning experiences that build independent reasoning in K-12 students, starting with grades 4 and 5.</p>
 <div class="strands">
-<div class="strand"><h3>Build</h3><p>AI learning systems for children in which the model is never given the answer, and help arrives only after a real attempt. <a href="#ignitethinking">See the app</a></p></div>
+<div class="strand"><h3>Build</h3><p>In the live app, children try a puzzle before they can ask for an educator-written hint. I designed the AI guide now in development to offer help without receiving the solution. <a href="#ignitethinking">See the app</a></p></div>
 <div class="strand"><h3>Measure</h3><p>Records and study designs that separate what a child did with help from what the child can do unaided. <a href="#measurement">See the measure</a></p></div>
 <div class="strand"><h3>Teach</h3><p>Courses and programs that get young people and founders building, from Linux labs in Iran to AI product courses at Stanford. <a href="#teaching">See the teaching</a></p></div>
 </div>
@@ -268,6 +269,7 @@ nav.top ul a{white-space:nowrap}
 <p class="kicker">Research in brief</p>
 <h2>What can children solve once the hints are gone?</h2>
 <p class="lead">In our proposed study, fourth and fifth graders would practice with one of three kinds of guidance: an AI guide that is never given the answer, the same guide also given the answer, or educator-written hints. We would then score their first responses to unfamiliar puzzles with strategy help turned off.</p>
+<p class="lead">At the Media Lab, I would build a child-scale benchmark that tests whether an AI tutor shortcuts a child’s thinking, directly or across a series of hints. I would then test whether those scores predict what children can solve on their own.</p>
 <p class="next">Two pieces of work make that study possible: <a href="#isolation">an architecture that keeps the solution out of the guide’s inputs</a>, and <a href="#measurement">a way to measure what a child can do unaided</a>. <a href="#research">Read the full proposal</a>.</p>
 </div></section>
 
@@ -423,7 +425,7 @@ nav.top ul a{white-space:nowrap}
 <div><p class="label">Plan</p><p>Year 1 builds and validates the measures; Year 2 runs the randomized comparison; Year 3 replicates it. Hypotheses and analysis are pre-registered, and measures, codebooks and the leakage test suite are released openly. First step: the supervised two-site pilot in early 2027.</p></div>
 </div>
 <div class="fields">
-<div><p class="label">Why now</p><p>In a randomized study of about 1,000 high school math students, unrestricted AI help improved assisted practice but cut later unaided exam performance by 17%, while a version that gave hints instead of answers showed no significant drop (Bastani et al., <i>PNAS</i>, 2025). Causal evidence is scarce: 52 of 1,686 papers in Stanford SCALE’s November 2026 review, five of them on US K-12 students. No study we have found tests an AI guide that is never given the answer.</p></div>
+<div><p class="label">Why now</p><p>In a randomized study of about 1,000 high school math students, unrestricted AI help improved assisted practice but cut later unaided exam performance by 17% compared with students who never had it, while a version that gave hints instead of answers showed no significant drop (<a href="https://doi.org/10.1073/pnas.2422633122">Bastani et al., <i>PNAS</i>, 2025</a>). Causal evidence is scarce: <a href="https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review">Stanford SCALE’s November 2026 review</a> counts 52 strong causal papers in a repository of 1,686. Only five student-facing studies were run in US K-12 settings, all of them new since March. No study we have found tests an AI guide that is never given the answer.</p></div>
 <div><p class="label">What I would build at the Media Lab</p><p>The study above measures children. The other half is the model: a child-scale benchmark that tests whether a tutor shortcuts a child’s thinking, directly or across a sequence of hints, and checks those model scores against what children then do unaided. <a href="https://impactbench.media.mit.edu">ImpactBench</a>, from the Media Lab’s Advancing Humans with AI program, found Learning and Skill Development to be the weakest of the 14 areas it assessed across ten models. The builds above are the designs I would test with it.</p></div>
 <div><p class="label">Long-term aim</p><p>A public body of research on how humans should learn when intelligence is abundant, that teachers, researchers, designers, parents and policymakers can use without buying anything.</p></div>
 <p class="label">Where this work fits at the MIT Media Lab</p>
